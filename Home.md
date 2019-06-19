@@ -18,6 +18,7 @@
 * [Material dashboard DOCS](https://demos.creative-tim.com/material-dashboard/docs/2.1/getting-started/introduction.html?_ga=2.137011127.66372125.1558957445-465210373.1558532151)
 * [Material dashboard github](https://github.com/creativetimofficial/material-dashboard)
 * [Icons - Material Design](https://material.io/tools/icons/?style=baseline)
+* [React Select](https://react-select.com/home)
 
 ## Reference
 * [agantty](https://www.agantty.com/)
